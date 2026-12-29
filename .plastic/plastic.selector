@@ -1,0 +1,4 @@
+repository "2D_Class/2D_Class 2026-12-29_16-02-03@18968230910561@cloud"
+  path "/"
+    br "/main"
+    co "/main"
